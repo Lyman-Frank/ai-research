@@ -90,3 +90,23 @@ function askAI() {
     answerBox.classList.add("ai-" + found.type);
   }, 600);
 }
+
+document.querySelectorAll(".ai-chart .bar").forEach(bar => {
+  const value = Number(bar.dataset.value);
+  const max = Number(bar.dataset.max);
+
+  const percent = (value / max) * 100;
+
+  // цвет: меньше ошибок = зеленее
+  const hue = 120 - (value / max) * 120;
+
+  bar.innerHTML = `
+    <div style="
+      width:${percent}%;
+      height:100%;
+      background:hsl(${hue},70%,50%);
+      border-radius:20px;
+      transition: width 1s ease;
+    "></div>
+  `;
+});
