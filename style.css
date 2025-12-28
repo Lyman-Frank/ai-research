@@ -29,8 +29,8 @@ nav a {
 }
 
 .hero {
-  min-height: 65vh;   /* было 90vh */
-  max-height: 700px; /* потолок по высоте */
+  min-height: 65vh;   
+  max-height: 700px;
   padding: 100px 20px;
   background:
     linear-gradient(rgba(10,30,20,0.85), rgba(10,30,20,0.85)),
