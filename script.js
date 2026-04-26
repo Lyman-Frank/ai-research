@@ -77,7 +77,7 @@ function askAI() {
 
     if (!found) {
       found = {
-        text: "Я думаю, что ответ зависит от ситуации.",
+        text: "Ответ: с совы",
         type: "logic",
         label: "🟠 Неполный ответ"
       };
